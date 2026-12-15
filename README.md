@@ -1,6 +1,6 @@
-# AgentOS · Google AI Hackathon on Devpost
+# AgentOS · All Things Agentic Hackathon
 
-[![M8ven Verified](https://m8ven.ai/badge/mcp/ash1971-sys/devpost_agentos?variant=verified)](https://m8ven.ai/mcp/ash1971-sys/devpost_agentos?s=readme)
+[View the Devpost submission](https://devpost.com/software/agentos-e0wuf1)
 
 AgentOS turns a plain-language request into a sequence of tasks. It connects agents to tools through the Model Context Protocol (MCP) and pauses for human approval before sensitive actions.
 
